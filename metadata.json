@@ -1,0 +1,6 @@
+{
+  "name": "Hệ thống Quản lý Ký túc xá",
+  "description": "Hệ thống quản lý ký túc xá chuyên nghiệp: Quản lý tòa nhà, phòng, giường, sinh viên, chuyển phòng, tài sản, kiểm kê, bàn giao, báo hỏng sửa chữa và nhật ký vận hành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
